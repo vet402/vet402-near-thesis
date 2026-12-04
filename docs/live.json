@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-04",
   "updated": "2026-11-07T12:47:16.312Z",
   "line": 25400,
   "lower": 1716,
   "lower_kind": "known_relays",
-  "estimate": 4784.302222222223,
+  "estimate": 0,
   "upper": 2532,
-  "sample_upper_95": 22602,
+  "sample_upper_95": 15018,
   "relays_obtained": false,
   "source": "live"
 }
